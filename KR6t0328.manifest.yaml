@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0328/v1
+canonical_location: https://kanripo.org/bkk/KR6t0328/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0328_001.yaml, hash: 'sha256:68a084d762f2c3c1220d407778d40d0e6400ad4436c3ad6f54c91ef4654071c4'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0328_001.markers.yaml, hash: 'sha256:c81e1c661084b8869558b530a6835f51cf833debe207d69fc428d750d9b0224c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3258
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0328_T_001-0381a10.h.1
+    span:
+    - body
+    - 0
+    - 3258
+  label: 當麻曼荼羅供式
+  type: section
+  level: 2
+metadata:
+  title: 當麻曼荼羅供式
+  identifiers:
+    krp: KR6t0328
+    canon: T
+    vol: '83'
+    'no': '2622'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0328.xml
+  edition:
+    short: bkk
+hash: sha256:04dd2923190b902cffa8a23c14bf256652e6d747a376147c11108a28216812c0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
